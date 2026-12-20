@@ -243,13 +243,6 @@
   .js body.loaded .branch ellipse:nth-of-type(5) { animation-delay: .9s; }
   html:not(.js) .branch path, html:not(.js) .branch ellipse { stroke-dashoffset: 0; }
 
-  .scroll-cue {
-    position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%);
-    display: flex; flex-direction: column; align-items: center; gap: 10px;
-    font-size: .66rem; letter-spacing: .32em; text-transform: uppercase; color: var(--taupe); text-decoration: none;
-  }
-  .scroll-cue i { position: relative; width: 1px; height: 46px; background: var(--line); overflow: hidden; }
-  .scroll-cue i::after { content: ""; position: absolute; left: 0; top: -50%; width: 1px; height: 50%; background: var(--gold-dark); animation: drip 2.2s var(--ease) infinite; }
   @keyframes drip { to { top: 110%; } }
 
   /* Hero – fotka cez celú šírku */
@@ -550,7 +543,6 @@
     .seal { left: -34px; bottom: 30px; width: 110px; height: 110px; }
     .seal text { font-size: 8.4px; letter-spacing: 2.4px; }
     .branch.b1 { width: 110px; right: -30px; }
-    .scroll-cue { display: none; }
     section { padding: 88px 0; }
     .about-visual { max-width: 460px; }
     .band { min-height: 480px; }
@@ -648,7 +640,6 @@
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Ut a Št 9:00 – 16:00, inak na objednávku</li>
       </ul>
     </div>
-    <a class="scroll-cue" href="#o-salone">Objaviť<i></i></a>
   </div>
 
   <!-- MARQUEE -->
